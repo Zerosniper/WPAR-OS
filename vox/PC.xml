@@ -1,0 +1,5 @@
+<prefab version="1.6.0">
+	<group name="laptop">
+		<vox file="MOD/vox/PC.vox" scale="0.12" collide="false" prop="true"/>
+	</group>
+</prefab>

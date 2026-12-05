@@ -1,0 +1,5 @@
+name = WPAR OS
+author = German_bits
+description = A laptop OS with apps, drawing tools and controls for the world.
+tags = Tool
+version = 2

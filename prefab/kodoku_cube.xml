@@ -1,0 +1,8 @@
+<prefab version="1.1.0">
+	<group name="kodoku_cube" pos="0 0 0" rot="0 0 0">
+		<body name="kodoku_cube" tags="wparos_kodoku_cube" pos="0 0 0" rot="0 0 0" dynamic="false">
+			<!-- 1.1 m = about eleven Teardown voxels on each edge. Centered on body. -->
+			<voxbox pos="-0.55 -0.55 -0.55" size="1.1 1.1 1.1" density="1" material="plastic" color="0.01 0.01 0.01"/>
+		</body>
+	</group>
+</prefab>
